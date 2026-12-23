@@ -1,13 +1,8 @@
 # I am Isaac Newton Dzikum
 
-🚀 *Future Codeforces grandmaster* 🚀
-
 ## Things I like
 - Software Architecture
 - Systems Programming
-
-## 📈 GitHub Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nisaacdz&layout=compact&theme=radical)
 
 ## 📬 Let's Connect
 - 💌 **Email:** [nisaacdz@gmail.com](mailto:nisaacdz@gmail.com)
